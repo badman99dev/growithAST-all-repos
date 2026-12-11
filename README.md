@@ -1,31 +1,26 @@
-# growithAST-all-repos — ZIP Archive
+# growithAST-all-repos
 
-ZIP snapshots of **all public repositories** of the GitHub user
-[`growithAST`](https://github.com/growithAST), packed into a single archive.
+Full source of **all public repositories** of the GitHub user
+[`growithAST`](https://github.com/growithAST), one folder per repo.
 
-## Contents (10 repos)
+## Folders
 
-| Repo | Type | ZIP size |
-|------|------|----------|
-| ast-pixel-films | AI-agent skill | ~140 MB |
-| ast-voggle-style | AI-agent skill | ~59 MB |
-| mm-reels | AI-agent skill | ~57 MB |
-| ast-roblox-shorts | AI-agent skill | ~37 MB |
-| meanwhile-mayank-style-mobile-AST | AI-agent skill | ~23 MB |
-| ZackD-style-skill | AI-agent skill | ~21 MB |
-| AST-toon-world | AI-agent skill | ~15 MB |
-| Paise-Decode-Skill-AST | AI-agent skill | ~15 MB |
-| Maya-Effect-AST | AI-agent skill | ~0.25 MB |
-| ast-ai-documentary | AI-agent skill | ~0.04 MB |
+| Folder | Type |
+|--------|------|
+| `ast-pixel-films` | AI-agent skill |
+| `ast-voggle-style` | AI-agent skill |
+| `mm-reels` | AI-agent skill |
+| `ast-roblox-shorts` | AI-agent skill |
+| `meanwhile-mayank-style-mobile-AST` | AI-agent skill |
+| `ZackD-style-skill` | AI-agent skill |
+| `AST-toon-world` | AI-agent skill |
+| `Paise-Decode-Skill-AST` | AI-agent skill |
+| `Maya-Effect-AST` | AI-agent skill |
+| `ast-ai-documentary` | AI-agent skill |
 
-All repos are AI-agent skills (each contains a `SKILL.md`), targeting Claude / Gemini / Antigravity.
+Every folder is the repo root (each has a `SKILL.md`). A combined ZIP snapshot
+is also attached under **Releases**.
 
-## Download
-
-The combined archive `growithAST-all-repos.zip` (~368 MB) is attached to the
-[**Releases**](../../releases) page (GitHub limits individual committed files to 100 MB,
-so the full ZIP ships as a Release asset).
-
-## Build date
+## Snapshot date
 
 2026-12-11

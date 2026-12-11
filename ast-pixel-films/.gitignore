@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.mp4
+/template/render/
+.hyperframes/artifacts/
+__pycache__/
+
+!examples/*/*.mp4
